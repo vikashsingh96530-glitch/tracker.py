@@ -1,0 +1,14 @@
+Performance Summary Report
+============================
+
+Top 3 Performers:
+name
+Jyoti            97.0
+Priya Singh      96.0
+Anushka Singh    94.0
+Name: marks, dtype: float64
+
+Lowest Avg Subject:
+Physics
+
+Class Average Marks: 77.75

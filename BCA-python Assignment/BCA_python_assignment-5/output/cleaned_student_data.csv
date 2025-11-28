@@ -1,0 +1,13 @@
+name,roll_no,gender,subject,marks,attendance,semester,grade
+Mohit,23BCA001,M,Math,78,92,1,B
+Abhinav Sharma,23BCA001,M,Physics,72,92,1,C
+Aman Kumar,23BCA001,M,Chemistry,81,92,1,B
+Geeta Gathori,23BCA002,F,Math,88,95,1,B
+Deepika,23BCA002,F,Physics,91,95,1,A
+Nisha Sharma,23BCA002,F,Chemistry,85,95,1,B
+Vikas Singh,23BCA003,M,Math,54,68,1,C
+Dev,23BCA003,M,Physics,47,68,1,Fail
+Ravi Verma,23BCA003,M,Chemistry,50,68,1,C
+Priya Singh,23BCA004,F,Math,96,98,1,A
+Anushka Singh,23BCA004,F,Physics,94,98,1,A
+Jyoti,23BCA004,F,Chemistry,97,98,1,A
